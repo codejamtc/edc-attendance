@@ -1,0 +1,43 @@
+# ── Dependencies ─────────────────────────────────────────────────────
+node_modules/
+.npm/
+
+# ── Build output ──────────────────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+
+# ── Environment (never commit secrets) ───────────────────────────────
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# ── Database & uploaded face images (runtime data) ───────────────────
+backend/data/attendance.db
+backend/data/attendance.db-shm
+backend/data/attendance.db-wal
+backend/data/faces/
+
+# ── Logs ──────────────────────────────────────────────────────────────
+backend/logs/
+*.log
+npm-debug.log*
+yarn-error.log
+
+# ── OS / IDE ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Test data ─────────────────────────────────────────────────────────
+backend/data/test.db
+backend/data/test.db-shm
+backend/data/test.db-wal
+
+# ── Native build artifacts (rebuilt during npm install) ───────────────
+build/
+*.node
